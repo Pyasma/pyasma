@@ -2,6 +2,8 @@
 
 Full stack AI developer and open source contributor. Former research intern at Kyutech.
 
+I also write docs and tutorials and help with community support. At Compyle I kept the docs up to date and made [demo and tutorial videos](https://youtube.com/playlist?list=PLMdbkH7Y0UITrpZvbVgdrB4R0CaoUL75d).
+
 🌐 **Portfolio:** [pyasma.vercel.app](https://pyasma.vercel.app)
 
 ## Open source at a glance
