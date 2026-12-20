@@ -2,18 +2,19 @@
 
 Software engineer and open source contributor. I like clear docs, good onboarding and tools that are easy to adopt.
 
-- Merged PRs in [Apache Airflow](https://github.com/apache/airflow), [OrchestratorInc](https://github.com/OrchestratorInc/agent-orchestrator) and [AgenticResourceRegistry](https://github.com/AgenticResourceRegistry/AgenticResourceRegistry)
-- Daily Arch Linux user, working on developer tools and AI agents
-
 📫 pranyasharma55555@gmail.com · 🌐 [pyasma.vercel.app](https://pyasma.vercel.app)
 
 ## Open Source
 
-![PRs merged](https://img.shields.io/github/issues-search?query=author%3APyasma%20is%3Apr%20is%3Amerged%20-user%3APyasma&label=PRs%20merged&color=2ea44f&style=for-the-badge)
-![Airflow PRs merged](https://img.shields.io/github/issues-search?query=repo%3Aapache%2Fairflow%20author%3APyasma%20is%3Apr%20is%3Amerged&label=Apache%20Airflow%20PRs%20merged&color=017cee&style=for-the-badge)
-![Agent Orchestrator PRs merged](https://img.shields.io/github/issues-search?query=repo%3AOrchestratorInc%2Fagent-orchestrator%20author%3APyasma%20is%3Apr%20is%3Amerged&label=Agent%20Orchestrator%20PRs%20merged&color=8957e5&style=for-the-badge)
-![PRs open](https://img.shields.io/github/issues-search?query=author%3APyasma%20is%3Apr%20is%3Aopen%20-user%3APyasma&label=PRs%20open&color=d29922&style=for-the-badge)
-![Followers](https://img.shields.io/github/followers/Pyasma?label=Followers&style=for-the-badge&color=0969da)
+I contribute to:
+
+<table>
+  <tr>
+    <td align="center"><a href="https://github.com/apache/airflow"><img src="https://github.com/apache.png?size=80" width="60" height="60" alt="Apache Airflow"><br><sub><b>Apache Airflow</b></sub></a></td>
+    <td align="center"><a href="https://github.com/OrchestratorInc/agent-orchestrator"><img src="https://github.com/OrchestratorInc.png?size=80" width="60" height="60" alt="OrchestratorInc"><br><sub><b>OrchestratorInc</b></sub></a></td>
+    <td align="center"><a href="https://github.com/AgenticResourceRegistry/AgenticResourceRegistry"><img src="https://github.com/AgenticResourceRegistry.png?size=80" width="60" height="60" alt="AgenticResourceRegistry"><br><sub><b>AgenticResourceRegistry</b></sub></a></td>
+  </tr>
+</table>
 
 ## Contributions
 
