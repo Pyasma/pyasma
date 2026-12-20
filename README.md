@@ -19,4 +19,9 @@ Software engineer and open source contributor. I like clear docs, good onboardin
 ## Recent merged PRs
 
 <!--RECENT_PRS:START-->
+- [feat(board): memory and CPU diagnostics for AO and every session](https://github.com/OrchestratorInc/agent-orchestrator/pull/5837) · OrchestratorInc/agent-orchestrator
+- [fix(gitworktree): remove worktrees with owner read-only dirs on Linux](https://github.com/OrchestratorInc/agent-orchestrator/pull/5696) · OrchestratorInc/agent-orchestrator
+- [fix(pr): link merge conflicts to the PR page instead of /conflicts](https://github.com/OrchestratorInc/agent-orchestrator/pull/5802) · OrchestratorInc/agent-orchestrator
+- [fix(tmux): pin detach-on-destroy on for AO sessions](https://github.com/OrchestratorInc/agent-orchestrator/pull/5458) · OrchestratorInc/agent-orchestrator
+- [fix(desktop): play a bundled notification sound instead of shell.beep()](https://github.com/OrchestratorInc/agent-orchestrator/pull/5554) · OrchestratorInc/agent-orchestrator
 <!--RECENT_PRS:END-->
