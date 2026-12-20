@@ -2,14 +2,14 @@
 
 Software engineer and open source contributor. I like clear docs, good onboarding and tools that are easy to adopt.
 
-- Merged PRs in [Apache Airflow](https://github.com/apache/airflow), [OrchestratorInc](https://github.com/OrchestratorInc/agent-orchestrator), [AgenticResourceRegistry](https://github.com/AgenticResourceRegistry/AgenticResourceRegistry) and [First Contributions](https://github.com/firstcontributions/first-contributions)
+- Merged PRs in [Apache Airflow](https://github.com/apache/airflow), [OrchestratorInc](https://github.com/OrchestratorInc/agent-orchestrator) and [AgenticResourceRegistry](https://github.com/AgenticResourceRegistry/AgenticResourceRegistry)
 - Daily Arch Linux user, working on developer tools and AI agents
 
 📫 pranyasharma55555@gmail.com · 🌐 [pyasma.vercel.app](https://pyasma.vercel.app)
 
-## Open source at a glance
+## Open Source
 
-![PRs merged](https://img.shields.io/github/issues-search?query=author%3APyasma%20is%3Apr%20is%3Amerged%20-user%3APyasma&label=PRs%20merged%20in%20other%20repos&color=2ea44f&style=for-the-badge)
+![PRs merged](https://img.shields.io/github/issues-search?query=author%3APyasma%20is%3Apr%20is%3Amerged%20-user%3APyasma&label=PRs%20merged&color=2ea44f&style=for-the-badge)
 ![Airflow PRs merged](https://img.shields.io/github/issues-search?query=repo%3Aapache%2Fairflow%20author%3APyasma%20is%3Apr%20is%3Amerged&label=Apache%20Airflow%20PRs%20merged&color=017cee&style=for-the-badge)
 
 ## Contributions
