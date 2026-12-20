@@ -11,6 +11,9 @@ Software engineer and open source contributor. I like clear docs, good onboardin
 
 ![PRs merged](https://img.shields.io/github/issues-search?query=author%3APyasma%20is%3Apr%20is%3Amerged%20-user%3APyasma&label=PRs%20merged&color=2ea44f&style=for-the-badge)
 ![Airflow PRs merged](https://img.shields.io/github/issues-search?query=repo%3Aapache%2Fairflow%20author%3APyasma%20is%3Apr%20is%3Amerged&label=Apache%20Airflow%20PRs%20merged&color=017cee&style=for-the-badge)
+![Agent Orchestrator PRs merged](https://img.shields.io/github/issues-search?query=repo%3AOrchestratorInc%2Fagent-orchestrator%20author%3APyasma%20is%3Apr%20is%3Amerged&label=Agent%20Orchestrator%20PRs%20merged&color=8957e5&style=for-the-badge)
+![PRs open](https://img.shields.io/github/issues-search?query=author%3APyasma%20is%3Apr%20is%3Aopen%20-user%3APyasma&label=PRs%20open&color=d29922&style=for-the-badge)
+![Followers](https://img.shields.io/github/followers/Pyasma?label=Followers&style=for-the-badge&color=0969da)
 
 ## Contributions
 
