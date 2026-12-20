@@ -1,0 +1,48 @@
+name: Update README
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Refresh recent merged PRs
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh search prs --author Pyasma --merged --limit 100 \
+            --json title,url,repository,closedAt > prs.json
+          jq -r '
+            map(select(.repository.nameWithOwner | startswith("Pyasma/") | not))
+            | sort_by(.closedAt) | reverse | .[:5][]
+            | "- [\(.title)](\(.url)) · \(.repository.nameWithOwner)"
+          ' prs.json > recent.md
+          python3 - <<'EOF'
+          import re
+          text = open("README.md").read()
+          block = open("recent.md").read().rstrip("\n")
+          new = re.sub(
+              r"(<!--RECENT_PRS:START-->).*?(<!--RECENT_PRS:END-->)",
+              lambda m: m.group(1) + "\n" + block + "\n" + m.group(2),
+              text,
+              flags=re.S,
+          )
+          open("README.md", "w").write(new)
+          EOF
+          rm prs.json recent.md
+
+      - name: Commit if changed
+        run: |
+          git diff --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "Update recent merged PRs"
+          git push
