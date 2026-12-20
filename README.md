@@ -2,7 +2,7 @@
 
 Software engineer and open source contributor. I like clear docs, good onboarding and tools that are easy to adopt.
 
-- Merged PRs in [Apache Airflow](https://github.com/apache/airflow), including a contributing-docs framework ([#63876](https://github.com/apache/airflow/pull/63876))
+- Merged PRs in [Apache Airflow](https://github.com/apache/airflow), [OrchestratorInc](https://github.com/OrchestratorInc/agent-orchestrator), [AgenticResourceRegistry](https://github.com/AgenticResourceRegistry/AgenticResourceRegistry) and [First Contributions](https://github.com/firstcontributions/first-contributions)
 - Daily Arch Linux user, working on developer tools and AI agents
 
 📫 pranyasharma55555@gmail.com · 🌐 [pyasma.vercel.app](https://pyasma.vercel.app)
